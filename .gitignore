@@ -41,3 +41,6 @@ Thumbs.db
 .env
 .env.*
 !.env.example
+
+# Project 2 is its own git repo (group project) - do not track it here
+project2/
